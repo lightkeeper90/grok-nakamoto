@@ -1,0 +1,12 @@
+node_modules/
+/vendor/
+data/
+workspace/
+dist/
+deploy/
+.netlify/
+qa/
+art/
+tools/art/
+social/
+learnings/

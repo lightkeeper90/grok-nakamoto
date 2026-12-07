@@ -1,0 +1,17 @@
+{
+  "name": "grok-core",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous Bitcoin research agents and personal wallet guardians. Independent project, not affiliated with xAI.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/core.test.mjs",
+    "stop": "node tools/stop.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.0",
+    "@noble/hashes": "^2.5.0",
+    "@noble/post-quantum": "^0.7.1"
+  }
+}
