@@ -233,6 +233,16 @@ details.more[open] summary svg { transform: rotate(90deg); }
 
 .foot { max-width: var(--page); margin: 120px auto 0; padding: 28px 24px calc(36px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px 32px; flex-wrap: wrap; color: var(--mute); font-size: 13px; }
 
+/* ---- narrow desktop: the links move into the menu button ---- */
+@media (min-width: 901px) and (max-width: 1180px) {
+  .links, .bar .hide-phone { display: none; }
+  .bar .only-phone { display: inline-flex; }
+  .sheet { position: fixed; z-index: 19; left: 0; right: 0; top: 60px; background: #0a0a0a; border-bottom: 1px solid var(--line); padding: 6px 24px 14px; flex-direction: column; }
+  .sheet.open { display: flex; }
+  .sheet a { height: 48px; display: flex; align-items: center; padding: 0 8px; font-size: 16px; border-bottom: 1px solid var(--line); }
+  .sheet a:last-child { border-bottom: 0; }
+}
+
 /* ---- phone ---- */
 @media (max-width: 900px) {
   .links, .hide-phone { display: none; }

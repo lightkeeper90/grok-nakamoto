@@ -3,7 +3,7 @@
 // when the page hands this file a real log entry (GNScene.play).
 (() => {
   'use strict';
-  const VER = '0.3.0';
+  const VER = '0.3.1';
   const LOOK = {
     research: ['book-open', '#a594f9'], quantum: ['atom', '#4ad8ec'], core: ['cpu', '#f5c04e'],
     privacy: ['eye-off', '#f58fc0'], security: ['shield', '#5fd6a2'], verify: ['check-check', '#7fb2ff'],
